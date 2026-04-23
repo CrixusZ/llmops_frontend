@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @import './base.css'; */
+@import 'tailwindcss';
+@import './markdown.css';
+
+@layer base {
+  .scrollbar-w-none {
+    scrollbar-width: none !important;
+  }
+  .scrollbar-w-none::-webkit-scrollbar {
+    display: none !important;
+  }
+  html,
+  body {
+    min-height: 600px;
+    min-width: 1200px;
+    height: 100%;
+    width: 100%;
+  }
+}
+
+/* 强制隐藏 Vue Flow 底部控制面板图标 */
+.vue-flow__controls {
+  display: none !important;
+}
